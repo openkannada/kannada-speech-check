@@ -1,0 +1,573 @@
+# Kannada test words for speech engines. Columns: word, source, note.
+# source: wiki = picked from word counts of Kannada Wikipedia by tools/select_words.py
+#         (note = the feature it was picked for); loan = common English loanword;
+#         edge = written for a specific spelling case (note says which).
+word	source	note
+ಪುನಃ	wiki	visarga
+ಸ್ವತಃ	wiki	visarga
+ಮೂಲತಃ	wiki	visarga
+ಬಹುಶಃ	wiki	visarga
+ಭಾಗಶಃ	wiki	visarga
+ಪ್ರಾಯಶಃ	wiki	visarga
+ಅಕ್ಷರಶಃ	wiki	visarga
+ನಮಃ	wiki	visarga
+ದುಃಖ	wiki	visarga
+ವಸ್ತುತಃ	wiki	visarga
+ದುಃಖದ	wiki	visarga
+ವಿಶೇಷತಃ	wiki	visarga
+ಪುನಃಸ್ಥಾಪನೆ	wiki	visarga
+ದುಃಖದಿಂದ	wiki	visarga
+ಅಂತಃಕಲಹ	wiki	visarga
+ವಿರುದ್ಧ	wiki	geminate_aspirate
+ವಿರುದ್ಧದ	wiki	geminate_aspirate
+ಪ್ರಸಿದ್ಧವಾಗಿದೆ	wiki	geminate_aspirate
+ಬೌದ್ಧಿಕ	wiki	geminate_aspirate
+ವಿಚ್ಛೇದನ	wiki	geminate_aspirate
+ಯುದ್ಧವು	wiki	geminate_aspirate
+ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ	wiki	geminate_aspirate
+ಪ್ರಬುದ್ಧ	wiki	geminate_aspirate
+ಯುದ್ಧಗಳಲ್ಲಿ	wiki	geminate_aspirate
+ಯುದ್ಧಗಳ	wiki	geminate_aspirate
+ಶ್ರದ್ಧಾ	wiki	geminate_aspirate
+ಪರಿಶುದ್ಧ	wiki	geminate_aspirate
+ಸಮೃದ್ಧವಾಗಿ	wiki	geminate_aspirate
+ಅಂತರ್ಯುದ್ಧದ	wiki	geminate_aspirate
+ವಿಶ್ವಯುದ್ಧದ	wiki	geminate_aspirate
+ಸಿದ್ಧೇಶ್ವರ	wiki	geminate_aspirate
+ಪಾಕಪದ್ಧತಿಯಲ್ಲಿ	wiki	geminate_aspirate
+ಪದ್ಧತಿಗಳಲ್ಲಿ	wiki	geminate_aspirate
+ಅವಿಚ್ಛಿನ್ನ	wiki	geminate_aspirate
+ಮಲಬದ್ಧತೆ	wiki	geminate_aspirate
+ಕೃಷಿ	wiki	vocalic_r
+ಹೃದಯ	wiki	vocalic_r
+ಸೃಷ್ಟಿ	wiki	vocalic_r
+ನೈಋತ್ಯ	wiki	vocalic_r
+ದೃಶ್ಯಗಳನ್ನು	wiki	vocalic_r
+ಸಮೃದ್ಧ	wiki	vocalic_r
+ಕೃತಿಯು	wiki	vocalic_r
+ಪ್ರಾಕೃತಿಕ	wiki	vocalic_r
+ಅಭಿವೃದ್ದಿ	wiki	vocalic_r
+ಪ್ರಕೃತಿಯಲ್ಲಿ	wiki	vocalic_r
+ಸೃಜನಾತ್ಮಕ	wiki	vocalic_r
+ಕೃ	wiki	vocalic_r
+ದೃಷ್ಟಿಯ	wiki	vocalic_r
+ಆವೃತವಾದ	wiki	vocalic_r
+ದೃಢೀಕರಣ	wiki	vocalic_r
+ಆವೃತ್ತಿಯಾಗಿದೆ	wiki	vocalic_r
+ನೇತೃತ್ವವನ್ನು	wiki	vocalic_r
+ಪ್ರವೃತ್ತಿಯು	wiki	vocalic_r
+ನಿವೃತ್ತರಾದ	wiki	vocalic_r
+ಪ್ರಕೃತಿಯನ್ನು	wiki	vocalic_r
+ನೃಪತುಂಗ	wiki	vocalic_r
+ಸಮೃದ್ಧವಾದ	wiki	vocalic_r
+ಸಾದೃಶ್ಯ	wiki	vocalic_r
+ಕೃಪೆಯಿಂದ	wiki	vocalic_r
+ಅದೃಶ್ಯ	wiki	vocalic_r
+ಸಂಗೀತ	wiki	anusvara_velar
+ಹಾಂಗ್	wiki	anusvara_velar
+ಅಂಕಗಳನ್ನು	wiki	anusvara_velar
+ತಿರುವಾಂಕೂರು	wiki	anusvara_velar
+ತುಂಗಭದ್ರಾ	wiki	anusvara_velar
+ಪಂಗಡದ	wiki	anusvara_velar
+ಸಂಗ್ರಹಿಸಲಾಗಿದೆ	wiki	anusvara_velar
+ಅಂಕಗಳ	wiki	anusvara_velar
+ಕಾಂಗ್ರೆಸ್ಸಿನ	wiki	anusvara_velar
+ಕಾಂಕ್ರೀಟಿನ	wiki	anusvara_velar
+ಶೃಂಗಸಭೆ	wiki	anusvara_velar
+ಪ್ರಾಂಗಣ	wiki	anusvara_velar
+ರೈಡಿಂಗ್	wiki	anusvara_velar
+ಸಂಘರ್ಷಕ್ಕೆ	wiki	anusvara_velar
+ಸಂಕೇತಿಸುವ	wiki	anusvara_velar
+ಫ್ರೆಂಚ್	wiki	anusvara_palatal
+ಮುಂಚಿತವಾಗಿ	wiki	anusvara_palatal
+ಪಂಚ	wiki	anusvara_palatal
+ಬೆಂಜಮಿನ್	wiki	anusvara_palatal
+ವಂಚನೆ	wiki	anusvara_palatal
+ಪಂಜಾಬ್ನ	wiki	anusvara_palatal
+ಪ್ರಪಂಚದಾದ್ಯಂತದ	wiki	anusvara_palatal
+ಸಂಚರಿಸಿ	wiki	anusvara_palatal
+ಲಿಂಚ್	wiki	anusvara_palatal
+ಪಂಚಾಕ್ಷರಿ	wiki	anusvara_palatal
+ಪಂಚಾಂಗದ	wiki	anusvara_palatal
+ಅಸ್ಥಿಪಂಜರ	wiki	anusvara_palatal
+ಸಂಚರಿಸುತ್ತವೆ	wiki	anusvara_palatal
+ಮಂಚು	wiki	anusvara_palatal
+ಮಂಜೇಶ್ವರ	wiki	anusvara_palatal
+ಅಂಡ್	wiki	anusvara_retroflex
+ಕ್ಯಾಲೆಂಡರ್	wiki	anusvara_retroflex
+ತಂಡಗಳ	wiki	anusvara_retroflex
+ಹದಿನೆಂಟು	wiki	anusvara_retroflex
+ತಂಡಗಳನ್ನು	wiki	anusvara_retroflex
+ಇಂಡೆಕ್ಸ್	wiki	anusvara_retroflex
+ಕಂಡವು	wiki	anusvara_retroflex
+ಕೇಳಿಕೊಂಡರು	wiki	anusvara_retroflex
+ನಿಂಟೆಂಡೊ	wiki	anusvara_retroflex
+ಮೊಂಟಾನಾ	wiki	anusvara_retroflex
+ದುಂಡನೆಯ	wiki	anusvara_retroflex
+ಇಂಡೋನೇಷಿಯನ್	wiki	anusvara_retroflex
+ತೊಡಗಿಸಿಕೊಂಡ	wiki	anusvara_retroflex
+ಕಂಡುಬರುವಂತೆ	wiki	anusvara_retroflex
+ಪೋಲೆಂಡಿನ	wiki	anusvara_retroflex
+ಒಂದು	wiki	anusvara_dental
+ಗ್ರಂಥಾಲಯ	wiki	anusvara_dental
+ಶತಮಾನದಿಂದ	wiki	anusvara_dental
+ಅದೊಂದು	wiki	anusvara_dental
+ತೊಂದರೆಗಳನ್ನು	wiki	anusvara_dental
+ಕೇಂದ್ರವಾದ	wiki	anusvara_dental
+ಆಗಿರುವುದರಿಂದ	wiki	anusvara_dental
+ಎತ್ತರದಿಂದ	wiki	anusvara_dental
+ಒಂದೊಮ್ಮೆ	wiki	anusvara_dental
+ಕುಶಲತೆಯಿಂದ	wiki	anusvara_dental
+ರಾಜನಿಂದ	wiki	anusvara_dental
+ಪರಿಶ್ರಮದಿಂದ	wiki	anusvara_dental
+ಪದ್ಧತಿಯಿಂದ	wiki	anusvara_dental
+ಮಾರುಕಟ್ಟೆಯಿಂದ	wiki	anusvara_dental
+ಬಂಧವನ್ನು	wiki	anusvara_dental
+ಎಂಬ	wiki	anusvara_labial
+ಚಾಂಪಿಯನ್	wiki	anusvara_labial
+ಆರಂಭವಾದ	wiki	anusvara_labial
+ದಂಪತಿಗಳು	wiki	anusvara_labial
+ದಂಪತಿಗಳಿಗೆ	wiki	anusvara_labial
+ಬೆಂಬಲಿಸಿದರು	wiki	anusvara_labial
+ಕಾದಂಬರಿಕಾರರು	wiki	anusvara_labial
+ಕೊತ್ತಂಬರಿ	wiki	anusvara_labial
+ಬೆಂಬಲವಾಗಿ	wiki	anusvara_labial
+ಅಂಪೈರ್	wiki	anusvara_labial
+ಹಿಂಬದಿಯ	wiki	anusvara_labial
+ಗಗನಚುಂಬಿ	wiki	anusvara_labial
+ಸಮಾರಂಭವು	wiki	anusvara_labial
+ಜಂಬಗಿ	wiki	anusvara_labial
+ಸಾಂಪ್ರದಾಯಕ	wiki	anusvara_labial
+ಸಂಸ್ಥೆ	wiki	anusvara_other
+ಸಂಸ್ಕೃತಿಗಳ	wiki	anusvara_other
+ವಿಶ್ವಸಂಸ್ಥೆಯ	wiki	anusvara_other
+ಸಂಸತ್	wiki	anusvara_other
+ಸಂಶೋಧನೆಯಲ್ಲಿ	wiki	anusvara_other
+ಸಂಸತ್ತಿನಲ್ಲಿ	wiki	anusvara_other
+ಸಂವೇದನೆ	wiki	anusvara_other
+ಸಂಯೋಜಿಸಿ	wiki	anusvara_other
+ಅಂಗಾಂಶದ	wiki	anusvara_other
+ಆಂಶಿಕ	wiki	anusvara_other
+ಸಂಶೋಧನೆಗಳಿಂದ	wiki	anusvara_other
+ಸಂಶೋಧನೆಗಳಿಗೆ	wiki	anusvara_other
+ಸಂಹಿತಾ	wiki	anusvara_other
+ಅಪಭ್ರಂಶ	wiki	anusvara_other
+ಅಹಿಂಸೆಯ	wiki	anusvara_other
+ಎಂ	wiki	anusvara_final
+ಅಸ್ಸಾಂ	wiki	anusvara_final
+ಫ್ರಂ	wiki	anusvara_final
+ಕಲಾಂ	wiki	anusvara_final
+ಯುರೇನಿಯಂ	wiki	anusvara_final
+ಪೂರಂ	wiki	anusvara_final
+ಕೈಲಾಸಂ	wiki	anusvara_final
+ರೂಂ	wiki	anusvara_final
+ಶ್ರೀರಂಗಂ	wiki	anusvara_final
+ನೀಲಂ	wiki	anusvara_final
+ವರ್ಗ	wiki	arkavattu
+ಕಾರ್ಮಿಕ	wiki	arkavattu
+ನಿರ್ಮಾಣದ	wiki	arkavattu
+ನಿರ್ದೇಶಿಸಿದ	wiki	arkavattu
+ಪ್ರದರ್ಶನಗಳನ್ನು	wiki	arkavattu
+ವರ್ಮಾ	wiki	arkavattu
+ಆಟಗಾರ್ತಿ	wiki	arkavattu
+ಪರ್ವ	wiki	arkavattu
+ಜೆರ್ರಿ	wiki	arkavattu
+ಸ್ವರ್ಣ	wiki	arkavattu
+ಗಮನಾರ್ಹವಾಗಿದೆ	wiki	arkavattu
+ಗರ್ಭಧಾರಣೆಯ	wiki	arkavattu
+ರಾಮಮೂರ್ತಿ	wiki	arkavattu
+ಕೀಬೋರ್ಡ್	wiki	arkavattu
+ದುರ್ಗ	wiki	arkavattu
+ನಾರ್ದರ್ನ್	wiki	arkavattu
+ಪ್ರಿಂಟರ್ಸ್	wiki	arkavattu
+ಸಂಧರ್ಭದಲ್ಲಿ	wiki	arkavattu
+ಪಾರ್ಶ್ವವಾಯು	wiki	arkavattu
+ಚರ್ಮಕ್ಕೆ	wiki	arkavattu
+ಸ್ಪರ್ಧೆಗಳನ್ನು	wiki	arkavattu
+ವಿಸರ್ಜನೆಯ	wiki	arkavattu
+ಆರ್ಗನೈಸೇಶನ್	wiki	arkavattu
+ಸೆಂಟರ್ನಲ್ಲಿ	wiki	arkavattu
+ದುರ್ಬಲವಾದ	wiki	arkavattu
+ದುರ್ಯೋಧನನು	wiki	arkavattu
+ಸಂಪುರ್ಣವಾಗಿ	wiki	arkavattu
+ಜಾರ್ಜಿಯಾದ	wiki	arkavattu
+ವಿಸರ್ಜನಾ	wiki	arkavattu
+ತೀರ್ಪಿನಲ್ಲಿ	wiki	arkavattu
+ಸ್ಪಾರ್ಟಾದ	wiki	arkavattu
+ಪಾರ್ಟ್ನರ್ಸ್	wiki	arkavattu
+ನಿರ್ಧರಿಸಬೇಕು	wiki	arkavattu
+ಪದಾರ್ಥವು	wiki	arkavattu
+ಸಂದರ್ಶನಗಳನ್ನು	wiki	arkavattu
+ಚಿತ್ರ	wiki	ra_ottu
+ಪ್ರೊ	wiki	ra_ottu
+ಆಕ್ರಮಣ	wiki	ra_ottu
+ಪ್ರದರ್ಶನಗಳು	wiki	ra_ottu
+ಪತ್ರಿಕೆಗಳು	wiki	ra_ottu
+ಸಿಂಡ್ರೋಮ್	wiki	ra_ottu
+ಪ್ರಭಾವದ	wiki	ra_ottu
+ಛತ್ರಪತಿ	wiki	ra_ottu
+ಪ್ರಸಾರವಾದ	wiki	ra_ottu
+ಡಿಸ್ಟ್ರಿಕ್ಟ್	wiki	ra_ottu
+ಪ್ರದರ್ಶಿಸಿದ	wiki	ra_ottu
+ಪ್ರೀತಮ್	wiki	ra_ottu
+ಪ್ರಕಟಿಸುತ್ತದೆ	wiki	ra_ottu
+ಜನಪ್ರಿಯವಾಗಿರುವ	wiki	ra_ottu
+ಪ್ರಕಟಗೊಂಡಿತು	wiki	ra_ottu
+ಪ್ರತಿಭಟನೆಯನ್ನು	wiki	ra_ottu
+ಪ್ರತಿಪಾದನೆ	wiki	ra_ottu
+ಮಿಶ್ರಣವಾಗಿದೆ	wiki	ra_ottu
+ಪ್ರಶಸ್ತಿಯನ್ನೂ	wiki	ra_ottu
+ಡೆಟ್ರಾಯಿಟ್	wiki	ra_ottu
+ಕೊಲೆಸ್ಟ್ರಾಲ್	wiki	ra_ottu
+ಪ್ರೋಟಿನ್	wiki	ra_ottu
+ವ್ಯಕ್ತಿಚಿತ್ರ	wiki	ra_ottu
+ಪ್ರತಿಮಾಶಾಸ್ತ್ರ	wiki	ra_ottu
+ಚಿತ್ರಗಳೆಂದರೆ	wiki	ra_ottu
+ಅತ್ಯಂತ	wiki	ya_ottu
+ಗ್ರ್ಯಾಂಡ್	wiki	ya_ottu
+ಅಸಂಖ್ಯಾತ	wiki	ya_ottu
+ಪ್ರಾಧ್ಯಾಪಕರಾಗಿ	wiki	ya_ottu
+ನಾಣ್ಯ	wiki	ya_ottu
+ಪೋರ್ಟ್ಲ್ಯಾಂಡ್	wiki	ya_ottu
+ಅತ್ಯಗತ್ಯ	wiki	ya_ottu
+ಹ್ಯಾರಿಸ್	wiki	ya_ottu
+ಕ್ಯಾಚ್	wiki	ya_ottu
+ಕಾರ್ಯವಿಧಾನಗಳು	wiki	ya_ottu
+ವೈವಿಧ್ಯತೆಯನ್ನು	wiki	ya_ottu
+ವಾರಾಂತ್ಯದಲ್ಲಿ	wiki	ya_ottu
+ಲ್ಯಾಪ್	wiki	ya_ottu
+ವ್ಯಾಧಿ	wiki	ya_ottu
+ಸಸ್ಯಕ್ಕೆ	wiki	ya_ottu
+ಬರ್ಬ್ಯಾಂಕ್	wiki	ya_ottu
+ಸೌಕರ್ಯಗಳ	wiki	ya_ottu
+ಲ್ಯಾಬ್ಸ್	wiki	ya_ottu
+ಮಧ್ಯಸ್ಥಿಕೆಯ	wiki	ya_ottu
+ಅಕ್ಯಾಡಮಿ	wiki	ya_ottu
+ಮತ್ತು	wiki	geminate
+ಮಾಡಲಾಗುತ್ತದೆ	wiki	geminate
+ಒಟ್ಟಾರೆ	wiki	geminate
+ಒಟ್ಟಿಗೆ	wiki	geminate
+ಎಲೆಗಳನ್ನು	wiki	geminate
+ಭಾರತವನ್ನು	wiki	geminate
+ತಿದ್ದುಪಡಿ	wiki	geminate
+ವೆಚ್ಚದ	wiki	geminate
+ನದಿಯನ್ನು	wiki	geminate
+ಗ್ರಂಥದಲ್ಲಿ	wiki	geminate
+ಕಾಡಿನಲ್ಲಿ	wiki	geminate
+ಕಾಣಿಸುತ್ತದೆ	wiki	geminate
+ದಿಕ್ಕಿಗೆ	wiki	geminate
+ವಾಸಿಸುತ್ತವೆ	wiki	geminate
+ದತ್ತಾತ್ರೇಯ	wiki	geminate
+ಹಣದುಬ್ಬರ	wiki	geminate
+ಸಣ್ಣಪುಟ್ಟ	wiki	geminate
+ಸಂಯುಕ್ತಗಳನ್ನು	wiki	geminate
+ಮೆರವಣಿಗೆಯಲ್ಲಿ	wiki	geminate
+ಗೊತ್ತಾಗುತ್ತದೆ	wiki	geminate
+ಸಲ್ಲಿಸುತ್ತಾರೆ	wiki	geminate
+ರೆಕ್ಕೆಗಳು	wiki	geminate
+ಒಳಪಟ್ಟ	wiki	geminate
+ಬೆಟ್ಟದಲ್ಲಿ	wiki	geminate
+ಲೋಕಸಭೆಯಲ್ಲಿ	wiki	geminate
+ಸಿಬ್ಬಂದಿಯನ್ನು	wiki	geminate
+ಒಪ್ಪುವುದಿಲ್ಲ	wiki	geminate
+ಹೆಸರುಗಳಲ್ಲಿ	wiki	geminate
+ಘಟನೆಯಲ್ಲಿ	wiki	geminate
+ಸಿಬ್ಬಂದಿಗೆ	wiki	geminate
+ಚಿಕ್ಕೋಡಿ	wiki	geminate
+ಒಳಕ್ಕೆ	wiki	geminate
+ತ್ಯಾಜ್ಯವನ್ನು	wiki	geminate
+ಹೆಂಡತಿಯನ್ನು	wiki	geminate
+ಮಿತ್ತಲ್	wiki	geminate
+ವ್ಯಾಸವನ್ನು	wiki	geminate
+ಷರತ್ತುಗಳನ್ನು	wiki	geminate
+ಇವುಗಳನ್ನೂ	wiki	geminate
+ಕರೆಯಲ್ಪಟ್ಟಿತು	wiki	geminate
+ನಡೆಯಲಿಲ್ಲ	wiki	geminate
+ಸಂಕೀರ್ಣದಲ್ಲಿ	wiki	geminate
+ಯಜ್ಞವನ್ನು	wiki	geminate
+ಪುನರುಜ್ಜೀವನದ	wiki	geminate
+ಸಾಧಿಸಿದ್ದಾರೆ	wiki	geminate
+ಪಡೆಯುತ್ತಿರುವ	wiki	geminate
+ಇಲ್ಲದೆಯೇ	wiki	geminate
+ಚಿಕಿತ್ಸೆಗಳನ್ನು	wiki	geminate
+ಸಂವೇದನೆಯನ್ನು	wiki	geminate
+ಹಚ್ಚ	wiki	geminate
+ಇನ್ನಾವುದೇ	wiki	geminate
+ಸಾಹಿತ್ಯಕ್ಕಾಗಿ	wiki	geminate
+ಮೊಕದ್ದಮೆಯಲ್ಲಿ	wiki	geminate
+ನಡೆದಿದ್ದ	wiki	geminate
+ಉಪನಾಮವನ್ನು	wiki	geminate
+ಸುತ್ತಿದ	wiki	geminate
+ಕೊಳದಲ್ಲಿ	wiki	geminate
+ಸೂತ್ರದಲ್ಲಿ	wiki	geminate
+ದೃಷ್ಟಿಕೋನಕ್ಕೆ	wiki	geminate
+ಈಜಿಪ್ಟ್ನಲ್ಲಿ	wiki	geminate
+ಚೆನ್ನಬಸಪ್ಪ	wiki	geminate
+ರಲ್ಲಿ	wiki	cluster
+ಪ್ರಾಣಿಗಳ	wiki	cluster
+ಮೆಕ್ಕೆ	wiki	cluster
+ಹಂತಗಳಲ್ಲಿ	wiki	cluster
+ಸುಪ್ರಸಿದ್ಧ	wiki	cluster
+ಮಾಡುವುದಕ್ಕೆ	wiki	cluster
+ನಡೆಸುತ್ತಿದ್ದ	wiki	cluster
+ಪರೋಕ್ಷ	wiki	cluster
+ಪೂರ್ತಿಯಾಗಿ	wiki	cluster
+ಪ್ರಸ್ತಾಪಿಸಿದರು	wiki	cluster
+ಅನಾರೋಗ್ಯ	wiki	cluster
+ಪ್ರಶಸ್ತಿಗಾಗಿ	wiki	cluster
+ವೀರೇಂದ್ರ	wiki	cluster
+ಭಿನ್ನವಾಗಿವೆ	wiki	cluster
+ದ್ರವ್ಯದ	wiki	cluster
+ಪ್ಲಾನೆಟ್	wiki	cluster
+ಮಾಣಿಕ್ಯ	wiki	cluster
+ಅನುಪಾತದಲ್ಲಿ	wiki	cluster
+ಪಂದ್ಯವೊಂದರಲ್ಲಿ	wiki	cluster
+ಉಲ್ಲೇಖಿಸಿದೆ	wiki	cluster
+ಕಾರ್ಯಕರ್ತರ	wiki	cluster
+ರಷ್ಟಿತ್ತು	wiki	cluster
+ಮೇಲ್ಭಾಗಕ್ಕೆ	wiki	cluster
+ರಾಜಧಾನಿಯನ್ನಾಗಿ	wiki	cluster
+ಜಾನುವಾರುಗಳನ್ನು	wiki	cluster
+ದರ್ಜೆಯನ್ನು	wiki	cluster
+ಅಭಿವೃದ್ಧಿಪಡಿಸಿ	wiki	cluster
+ಪಟ್ಟಣಗಳನ್ನು	wiki	cluster
+ಬಟ್ಟೆಗಳಿಗೆ	wiki	cluster
+ಬೇಕಾಗಿತ್ತು	wiki	cluster
+ಅಥವಾ	wiki	aspirate
+ಫೆಡರಲ್	wiki	aspirate
+ಪಂಥದ	wiki	aspirate
+ದಂತಕಥೆ	wiki	aspirate
+ಪ್ರತಿಭಾ	wiki	aspirate
+ನಾಗಾಭರಣ	wiki	aspirate
+ಭ್ರೂಣದ	wiki	aspirate
+ಮಧ್ಯಯುಗದಲ್ಲಿ	wiki	aspirate
+ಅಭಿರುಚಿ	wiki	aspirate
+ವಿಠಲ್	wiki	aspirate
+ತಿಥಿ	wiki	aspirate
+ವಿಫಲವಾದರೆ	wiki	aspirate
+ವಿಫಲವಾದವು	wiki	aspirate
+ಗಝಲ್	wiki	aspirate
+ವಿಷ್ಣುವರ್ಧನನ	wiki	aspirate
+ಮೈಸೂರು	wiki	diphthong
+ಸೈನಿಕರು	wiki	diphthong
+ದುಬೈ	wiki	diphthong
+ಪೈಲಟ್	wiki	diphthong
+ಚೆನೈ	wiki	diphthong
+ಭೂವೈಜ್ಞಾನಿಕ	wiki	diphthong
+ಮೈಸೂರಿಗೆ	wiki	diphthong
+ಮಿಸೌರಿ	wiki	diphthong
+ಟೈಲ್	wiki	diphthong
+ಕ್ವಾಲಿಫೈಯರ್	wiki	diphthong
+ಬೈದು	wiki	diphthong
+ದೈ	wiki	diphthong
+ಅಲ್ಟ್ರಾಸೌಂಡ್	wiki	diphthong
+ಎಐ	wiki	diphthong
+ಬ್ರೌನಿಯನ್	wiki	diphthong
+ಎಂದು	wiki	initial_vowel
+ಆಯ್ದ	wiki	initial_vowel
+ಉಪನಿಷತ್	wiki	initial_vowel
+ಇಳಿಜಾರು	wiki	initial_vowel
+ಉಪದೇಶ	wiki	initial_vowel
+ಎಡಿಸನ್	wiki	initial_vowel
+ಅಪ್ಲೈಡ್	wiki	initial_vowel
+ಅವನತಿಗೆ	wiki	initial_vowel
+ಆಟವಾಡಲು	wiki	initial_vowel
+ಉದಾಹರಣೆಯು	wiki	initial_vowel
+ಅವರ	wiki	final_inherent_a
+ಮಾಧ್ಯಮ	wiki	final_inherent_a
+ರೂಪದ	wiki	final_inherent_a
+ದುರ್ಬಲ	wiki	final_inherent_a
+ಕೊಲ್ಕತ್ತ	wiki	final_inherent_a
+ಗಾಯ	wiki	final_inherent_a
+ಪ್ರಶಸ್ತಿಗಳ	wiki	final_inherent_a
+ದೇಶದಿಂದ	wiki	final_inherent_a
+ಪ್ರಾಧಾನ್ಯ	wiki	final_inherent_a
+ಕಷಾಯ	wiki	final_inherent_a
+ಜನ್ಮಸ್ಥಳ	wiki	final_inherent_a
+ಜೊತೆಗಾರ	wiki	final_inherent_a
+ಸ್ಮರಣೀಯ	wiki	final_inherent_a
+ಮುಳ್ಳಿನ	wiki	final_inherent_a
+ಮಂದಿಯ	wiki	final_inherent_a
+ವಯಸ್ಸಿನಿಂದ	wiki	final_inherent_a
+ಶಾಸಕರ	wiki	final_inherent_a
+ಉನ್ಮಾದ	wiki	final_inherent_a
+ನಳಂದ	wiki	final_inherent_a
+ಶುಲ್ಕದ	wiki	final_inherent_a
+ಅವರು	wiki	final_short_vowel
+ಇರುವುದು	wiki	final_short_vowel
+ವಿನ್ಯಾಸವನ್ನು	wiki	final_short_vowel
+ವಿಮರ್ಶೆಗಳನ್ನು	wiki	final_short_vowel
+ಆಕೆಯು	wiki	final_short_vowel
+ಏಪ್ರಿಲ್ನಲ್ಲಿ	wiki	final_short_vowel
+ಹರಡಿ	wiki	final_short_vowel
+ಕೊಡಲಾಯಿತು	wiki	final_short_vowel
+ಕೈಯನ್ನು	wiki	final_short_vowel
+ಹೊಂದಿರುವವರು	wiki	final_short_vowel
+ತಪ್ಪಿ	wiki	final_short_vowel
+ಮಾಡಲ್ಪಟ್ಟಿತು	wiki	final_short_vowel
+ಚಿಂತನೆಗಳು	wiki	final_short_vowel
+ಆಚಾರ್ಯರು	wiki	final_short_vowel
+ಬೀರಿದರು	wiki	final_short_vowel
+ಮಾದರಿಗಳಿಗೆ	wiki	final_short_vowel
+ವಿವರಗಳಿಗೆ	wiki	final_short_vowel
+ಒಗಟುಗಳು	wiki	final_short_vowel
+ಭಾರತೀಯರಲ್ಲಿ	wiki	final_short_vowel
+ಬೇಟೆಯಾಡಿ	wiki	final_short_vowel
+ಹಾಗೂ	wiki	final_long_vowel
+ಎಂದೇ	wiki	final_long_vowel
+ಸ್ಟುಡಿಯೋ	wiki	final_long_vowel
+ಅದಲ್ಲದೇ	wiki	final_long_vowel
+ಅಲ್ಲೇ	wiki	final_long_vowel
+ಪಿಜ್ಜಾ	wiki	final_long_vowel
+ಸಂಧ್ಯಾ	wiki	final_long_vowel
+ಅವರದೇ	wiki	final_long_vowel
+ಅದರಲ್ಲಿಯೂ	wiki	final_long_vowel
+ಪದ್ಮಾ	wiki	final_long_vowel
+ಕೊನೆಗೂ	wiki	final_long_vowel
+ರಾಜಶ್ರೀ	wiki	final_long_vowel
+ನಮೋ	wiki	final_long_vowel
+ಮೂವರೂ	wiki	final_long_vowel
+ಪುರಸಭಾ	wiki	final_long_vowel
+ಆಲೋಚನಾ	wiki	final_long_vowel
+ಚಂದ್ರಕಲಾ	wiki	final_long_vowel
+ಹೆಸರಿನಿಂದಲೇ	wiki	final_long_vowel
+ಲೇಖನಗಳನ್ನೂ	wiki	final_long_vowel
+ಸರಕಾರೀ	wiki	final_long_vowel
+ಆಫ್	wiki	final_consonant
+ಅಯ್ಯರ್	wiki	final_consonant
+ಸೆಕೆಂಡ್	wiki	final_consonant
+ಡಿಪಾರ್ಟ್ಮೆಂಟ್	wiki	final_consonant
+ಕಂಬೈನ್ಸ್	wiki	final_consonant
+ಆಕಾಶ್	wiki	final_consonant
+ಆರ್ಕ್	wiki	final_consonant
+ಆಯ್ನ್	wiki	final_consonant
+ಹೋಮರ್	wiki	final_consonant
+ಬ್ರೇನ್	wiki	final_consonant
+ಆಕ್ಸಿಟೋಸಿನ್	wiki	final_consonant
+ಬನ್	wiki	final_consonant
+ಪ್ಯಾರಾಲಿಂಪಿಕ್	wiki	final_consonant
+ನಿಯಾನ್	wiki	final_consonant
+ಪೋಸ್ಟ್ಕೋಡ್	wiki	final_consonant
+ಇದು	wiki	plain
+ಇವನ	wiki	plain
+ಏಕ	wiki	plain
+ಅರೆ	wiki	plain
+ಹಾಲಿನ	wiki	plain
+ಮೂಗಿನ	wiki	plain
+ಹಾಕಿತು	wiki	plain
+ಗಾಯದ	wiki	plain
+ಇದುವರೆಗೂ	wiki	plain
+ರೀತಿಯಾದ	wiki	plain
+ಬದುಕಲು	wiki	plain
+ಕರೆಯಲು	wiki	plain
+ಮೋದಿಯವರು	wiki	plain
+ಪದವಾಗಿ	wiki	plain
+ಲಾಮಾ	wiki	plain
+ಜನರಿಗೂ	wiki	plain
+ದವರೆಗೆ	wiki	plain
+ಹಲೋ	wiki	plain
+ನೂಲಿನ	wiki	plain
+ದೀಪು	wiki	plain
+ಬಸ್	loan	
+ಬ್ಯಾಂಕ್	loan	
+ಕಂಪ್ಯೂಟರ್	loan	
+ಮೊಬೈಲ್	loan	
+ಫೋನ್	loan	
+ಆಫೀಸ್	loan	
+ಟಿಕೆಟ್	loan	
+ಡಾಕ್ಟರ್	loan	
+ಹಾಸ್ಪಿಟಲ್	loan	
+ಸ್ಕೂಲ್	loan	
+ಕಾಲೇಜ್	loan	
+ಬುಕ್	loan	
+ಟೀ	loan	
+ಕಾಫಿ	loan	
+ಟ್ರೈನ್	loan	
+ಸ್ಟೇಷನ್	loan	
+ಪೊಲೀಸ್	loan	
+ಸಿನಿಮಾ	loan	
+ಟಿವಿ	loan	
+ರೇಡಿಯೋ	loan	
+ಇಂಟರ್ನೆಟ್	loan	
+ಇಮೇಲ್	loan	
+ಕ್ರಿಕೆಟ್	loan	
+ಟೆನಿಸ್	loan	
+ಪೆನ್ಸಿಲ್	loan	
+ಟೇಬಲ್	loan	
+ಕಾರ್	loan	
+ಬೈಕ್	loan	
+ಲಾರಿ	loan	
+ಆಟೋ	loan	
+ಟ್ಯಾಕ್ಸಿ	loan	
+ಹೋಟೆಲ್	loan	
+ರೆಸ್ಟೋರೆಂಟ್	loan	
+ಶಾಪಿಂಗ್	loan	
+ಮಾಲ್	loan	
+ಅಪ್ಲಿಕೇಶನ್	loan	
+ಪ್ರಿಂಟರ್	loan	
+ಸರ್ವರ್	loan	
+ಡೇಟಾ	loan	
+ಫೈಲ್	loan	
+ಫೋಲ್ಡರ್	loan	
+ಬ್ಯಾಟರಿ	loan	
+ಚಾರ್ಜರ್	loan	
+ಸ್ಕ್ರೀನ್	loan	
+ರೀಡರ್	loan	
+ಮೀಟಿಂಗ್	loan	
+ಮ್ಯಾನೇಜರ್	loan	
+ಕಂಪನಿ	loan	
+ಲೋನ್	loan	
+ಚೆಕ್	loan	
+ಕ್ರೆಡಿಟ್	loan	
+ಕಾರ್ಡ್	loan	
+ಜಿಮ್	loan	
+ಪಾಸ್ಪೋರ್ಟ್	loan	
+ವೀಸಾ	loan	
+ಫ್ಲೈಟ್	loan	
+ಏರ್ಪೋರ್ಟ್	loan	
+ಸಾಫ್ಟ್ವೇರ್	loan	
+ವೆಬ್‌ಸೈಟ್	edge	zero-width non-joiner keeps the halant form
+ಪಾಸ್‌ವರ್ಡ್	edge	zero-width non-joiner keeps the halant form
+ಆನ್‌ಲೈನ್	edge	zero-width non-joiner keeps the halant form
+ಡೌನ್‌ಲೋಡ್	edge	zero-width non-joiner keeps the halant form
+ಫುಟ್‌ಬಾಲ್	edge	zero-width non-joiner keeps the halant form
+ಬೆಂಗಳೂರು‌ನಲ್ಲಿ	edge	zero-width non-joiner keeps the halant form
+ಕಾರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಸೂರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಧೈರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಆಶ್ಚರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಕಾರ್‍ಯಕ್ರಮ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಔದಾರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಮಾಧುರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಶೌರ್‍ಯ	edge	old-style arkavattu, ra + virama + zero-width joiner
+ಕೀಲಿ	edge	vowel sign in decomposed form (NFD)
+ನೀರು	edge	vowel sign in decomposed form (NFD)
+ಬೇಕು	edge	vowel sign in decomposed form (NFD)
+ಕೈ	edge	vowel sign in decomposed form (NFD)
+ಕೊಡು	edge	vowel sign in decomposed form (NFD)
+ಹೋಗು	edge	vowel sign in decomposed form (NFD)
+ಮೈಸೂರು	edge	vowel sign in decomposed form (NFD)
+ತೊಂದರೆ	edge	vowel sign in decomposed form (NFD)
+ಕೋಟೆ	edge	vowel sign in decomposed form (NFD)
+ಬೈಸಿಕಲ್	edge	vowel sign in decomposed form (NFD)
+ಜ಼ಮೀನ್	edge	nukta
+ಫ಼ೋನ್	edge	nukta
+ಜ಼ೀರೋ	edge	nukta
+ಫ಼್ರಿಜ್	edge	nukta
+ಜ಼ಿಲ್ಲೆ	edge	nukta
+ಅಱಿದು	edge	old letter ಱ or ೞ
+ಮೂಱು	edge	old letter ಱ or ೞ
+ತೋಱಿ	edge	old letter ಱ or ೞ
+ಏಱಿ	edge	old letter ಱ or ೞ
+ಪೇೞ್ದು	edge	old letter ಱ or ೞ
+ಬೞಿಯಂ	edge	old letter ಱ or ೞ
+ನೆಗೞ್ದ	edge	old letter ಱ or ೞ
+ಪೊೞಲ	edge	old letter ಱ or ೞ
+ಕೞಿದು	edge	old letter ಱ or ೞ
+ಬಾೞ್	edge	old letter ಱ or ೞ
+ಋಷಿ	edge	independent vowel or sign alone
+ಋತು	edge	independent vowel or sign alone
+ಋಣ	edge	independent vowel or sign alone
+ೠ	edge	independent vowel or sign alone
+ಅಃ	edge	independent vowel or sign alone
+ಓಂ	edge	independent vowel or sign alone

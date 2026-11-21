@@ -1,0 +1,36 @@
+# Features a test item exercises, found by pattern so no item is tagged by hand.
+# Patterns are Python regular expressions over the NFC form of the item, except
+# "decomposed", "zwj" and "zwnj", which are checked on the raw text.
+
+[patterns]
+geminate = "([ಕ-ಹೞ])್\\1"
+geminate_aspirate = "(ಕ್ಖ|ಗ್ಘ|ಚ್ಛ|ಜ್ಝ|ಟ್ಠ|ಡ್ಢ|ತ್ಥ|ದ್ಧ|ಪ್ಫ|ಬ್ಭ)"
+cluster = "[ಕ-ಹೞ]್[ಕ-ಹೞ]"
+arkavattu = "ರ್[ಕ-ಹೞ]"
+ra_ottu = "[ಕ-ಹೞ]್ರ"
+ya_ottu = "[ಕ-ಹೞ]್ಯ"
+anusvara_velar = "ಂ[ಕಖಗಘಙ]"
+anusvara_palatal = "ಂ[ಚಛಜಝಞ]"
+anusvara_retroflex = "ಂ[ಟಠಡಢಣ]"
+anusvara_dental = "ಂ[ತಥದಧನ]"
+anusvara_labial = "ಂ[ಪಫಬಭಮ]"
+anusvara_other = "ಂ[ಯರಱಲಳವಶಷಸಹೞ]"
+anusvara_final = "ಂ$"
+visarga = "ಃ"
+vocalic_r = "[ಋೠೃೄ]"
+aspirate = "[ಖಘಛಝಠಢಥಧಫಭ]"
+retroflex = "[ಟಠಡಢಣಳಷ]"
+sibilant = "[ಶಷಸ]"
+old_letters = "[ೞಱ]"
+nukta = "಼"
+diphthong = "[ಐಔೈೌ]"
+final_inherent_a = "[ಕ-ಹೞ]$"
+final_short_vowel = "[ಿುೆೊ]$"
+final_long_vowel = "[ಾೀೂೇೋ]$"
+final_consonant = "್$"
+initial_vowel = "^[ಅ-ಔೠೡ]"
+
+[raw_patterns]
+decomposed = "[ೕೖ]|ೊ"
+zwj = "‍"
+zwnj = "‌"
