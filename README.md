@@ -1,8 +1,8 @@
 # kannada-speech-check
 
-A test list and checker for how a speech engine pronounces Kannada. It runs [eSpeak NG](https://github.com/espeak-ng/espeak-ng), the open voice behind NVDA, Orca and several Android screen readers, on 683 Kannada items and compares its phonemes with the ones Kannada spelling calls for.
+A test list and checker for how a speech engine pronounces Kannada. It runs [eSpeak NG](https://github.com/espeak-ng/espeak-ng), the open voice behind NVDA, Orca and several Android screen readers, on 683 Kannada items and compares its phonemes with the ones Kannada spelling calls for. eSpeak NG 1.53.0 says 44.2% of them right.
 
-Kannada spelling is close to phonemic, so the expected phonemes come from rules, not from a hand-written transcription per word. The rules are data in [rules/orthography.toml](rules/orthography.toml): one phoneme per letter and vowel sign, the anusvara taking the nasal of the next consonant's place, doubled consonants as one long consonant, and the notation differences that do not count as errors.
+Kannada spelling is close to phonemic, so the expected phonemes come from rules instead of a hand-written transcription per word. The rules are data in [rules/orthography.toml](rules/orthography.toml): one phoneme per letter and vowel sign, the anusvara taking the nasal of the next consonant's place, doubled consonants as one long consonant, and the notation differences that do not count as errors.
 
 ## Test list
 
@@ -46,6 +46,14 @@ eSpeak NG 1.53.0 goes from 302 of 683 items right (44.2%) to 681 (99.7%) with 5 
 uv run --with pytest pytest
 ```
 
+## Related
+
+- [kannadi](https://github.com/openkannada/kannadi): Kannada text normalization and akshara segmentation.
+- [kannada-readiness](https://github.com/openkannada/kannada-readiness): the scorecard, whose task 9 asks whether a screen reader can read Kannada.
+- [kannada-test-corpus](https://github.com/openkannada/kannada-test-corpus): every Kannada test set across Open Kannada, with source and license.
+
 ## License
 
 Code is MIT OR Apache-2.0. The test list, rules and results are CC BY 4.0. The Wikipedia words were chosen from word counts of Kannada Wikipedia by its contributors; only the words are included. See [REUSE.toml](REUSE.toml).
+
+Part of [Open Kannada](https://github.com/openkannada), free and open-source tools that make Kannada work properly on computers.
