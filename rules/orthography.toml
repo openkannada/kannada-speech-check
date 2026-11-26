@@ -1,0 +1,136 @@
+# Expected pronunciation of Kannada script, written as rules rather than per word.
+#
+# Kannada spelling is close to phonemic, so a word's expected phonemes follow from its
+# letters. Symbols are broad IPA in the notation of [normalize] below. Where a list is
+# given, any of its members is accepted.
+
+[consonants]
+"ಕ" = "k"
+"ಖ" = "kʰ"
+"ಗ" = "ɡ"
+"ಘ" = "ɡʰ"
+"ಙ" = "ŋ"
+"ಚ" = "c"
+"ಛ" = "cʰ"
+"ಜ" = "ɟ"
+"ಝ" = "ɟʰ"
+"ಞ" = "ɲ"
+"ಟ" = "ʈ"
+"ಠ" = "ʈʰ"
+"ಡ" = "ɖ"
+"ಢ" = "ɖʰ"
+"ಣ" = "ɳ"
+"ತ" = "t"
+"ಥ" = "tʰ"
+"ದ" = "d"
+"ಧ" = "dʰ"
+"ನ" = "n"
+"ಪ" = "p"
+# Speakers use [f] for ಫ in loanwords and often in native words too.
+"ಫ" = ["pʰ", "f"]
+"ಬ" = "b"
+"ಭ" = "bʰ"
+"ಮ" = "m"
+"ಯ" = "j"
+"ರ" = "r"
+# ಱ (old trilled r) is read as ರ today.
+"ಱ" = "r"
+"ಲ" = "l"
+"ಳ" = "ɭ"
+"ವ" = "v"
+"ಶ" = "ʃ"
+"ಷ" = "ʂ"
+"ಸ" = "s"
+"ಹ" = "h"
+# ೞ (old retroflex approximant) is read as ಳ today.
+"ೞ" = ["ɭ", "ɻ"]
+
+# Consonant followed by the nukta sign U+0CBC.
+[nukta]
+"ಜ" = "z"
+"ಫ" = "f"
+
+[vowels]
+inherent = "a"
+
+[vowels.independent]
+"ಅ" = "a"
+"ಆ" = "aː"
+"ಇ" = "i"
+"ಈ" = "iː"
+"ಉ" = "u"
+"ಊ" = "uː"
+"ಋ" = "ru"
+"ೠ" = "ruː"
+"ಌ" = "lu"
+"ೡ" = "luː"
+"ಎ" = "e"
+"ಏ" = "eː"
+"ಐ" = "ai"
+"ಒ" = "o"
+"ಓ" = "oː"
+"ಔ" = "au"
+
+[vowels.signs]
+"ಾ" = "aː"
+"ಿ" = "i"
+"ೀ" = "iː"
+"ು" = "u"
+"ೂ" = "uː"
+"ೃ" = "ru"
+"ೄ" = "ruː"
+"ೢ" = "lu"
+"ೣ" = "luː"
+"ೆ" = "e"
+"ೇ" = "eː"
+"ೈ" = "ai"
+"ೊ" = "o"
+"ೋ" = "oː"
+"ೌ" = "au"
+
+[marks]
+virama = "್"
+nukta = "಼"
+visarga = "h"
+# Joiners select a glyph form; they do not change the sound.
+ignore = ["\u200c", "\u200d"]
+
+# Anusvara takes the nasal of the following stop's place; [m] elsewhere.
+[anusvara]
+default = "m"
+
+[anusvara.before]
+"ಕಖಗಘಙ" = "ŋ"
+"ಚಛಜಝಞ" = "ɲ"
+"ಟಠಡಢಣ" = "ɳ"
+"ತಥದಧನ" = "n"
+"ಪಫಬಭಮ" = "m"
+
+# Two identical consonants with no vowel between them are one long consonant, and an
+# unaspirated stop before its aspirated partner is a long aspirated stop (ಬುದ್ಧ).
+[gemination]
+long = "ː"
+aspiration = "ʰ"
+
+# eSpeak writes a long nasal, liquid, glide or fricative as the phoneme twice. These have
+# no release, so the doubled phoneme already sounds like one long consonant. A doubled
+# stop or affricate is different: it is released and closed again, and is not merged.
+[normalize.long_continuants]
+letters = "mnɲɳŋlɭrjvsʃʂhfz"
+
+# Notation differences that are not pronunciation differences. Applied in order to
+# both the expected and the engine's IPA before comparing.
+[normalize]
+replace = [
+  ["ˈ", ""], ["ˌ", ""], ["‿", ""], ["ˑ", ""],
+  ["t͡ʃ", "c"], ["d͡ʒ", "ɟ"], ["tʃ", "c"], ["dʒ", "ɟ"], ["ʧ", "c"], ["ʤ", "ɟ"],
+  ["ɐɪ", "ai"], ["aɪ", "ai"], ["ɐʊ", "au"], ["aʊ", "au"],
+  ["ɐ", "a"],
+  ["ɕ", "ʃ"],
+  ["ʋ", "v"], ["w", "v"],
+  ["ɾ", "r"],
+  ["ʱ", "ʰ"], ["ɦ", "ʰ"],
+  ["g", "ɡ"],
+  ["̪", ""], ["̯", ""], ["͡", ""],
+  ["ʰː", "ːʰ"],
+]

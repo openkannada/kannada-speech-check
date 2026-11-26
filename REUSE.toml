@@ -1,0 +1,14 @@
+version = 1
+SPDX-PackageName = "kannada-speech-check"
+SPDX-PackageDownloadLocation = "https://github.com/openkannada/kannada-speech-check"
+
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 The Open Kannada Authors"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+[[annotations]]
+path = ["data/**", "rules/**", "results/**", "**/*.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 The Open Kannada Authors"
+SPDX-License-Identifier = "CC-BY-4.0"
