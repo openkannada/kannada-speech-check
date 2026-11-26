@@ -34,7 +34,7 @@ Two notes on what counts as an error:
 
 ## Results
 
-eSpeak NG 1.53.0 goes from 302 of 683 items right (44.2%) to 681 (99.7%) with 5 Kannada changes. Details and each change on its own are in [results/README.md](results/README.md).
+eSpeak NG 1.53.0 goes from 302 of 683 items right (44.2%) to 681 (99.7%) with 5 Kannada changes. The changes were written against this list, so on 1,713 held-out words from WikiPron the gain is from 60.9% to 94.8%. Details, the 5 changes and each one on its own are in [results/README.md](results/README.md).
 
 ## Tools
 
