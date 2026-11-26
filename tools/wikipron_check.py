@@ -2,7 +2,7 @@
 
 Usage: python tools/wikipron_check.py WIKIPRON.tsv --espeak BIN [--data-path DIR] [--label L]
 
-Get the file from https://github.com/CUNY-CL/wikipron (data/scrape/tsv/kan_knda_broad.tsv,
+Get the file from https://github.com/CUNY-CL/wikipron at commit 1b6fce9 (data/scrape/tsv/kan_knda_broad.tsv,
 CC BY-SA, from Wiktionary). It is not copied into this repository. Also reports how
 often the rules in rules/orthography.toml agree with WikiPron.
 """

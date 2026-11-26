@@ -2,6 +2,10 @@
 
 eSpeak NG `master` at ee9fa7cc (1.53.0), before and after 5 Kannada changes: long stops, a tapped ರ, ೞ and decomposed vowel signs, number words, and a zero-width joiner after the virama. "Correct" means every phoneme matches; PER is the phoneme error rate. Run on 22 November 2026.
 
+Each change is 1 commit on ee9fa7cc, in a branch of a fork of eSpeak NG: [kn-long-stops](https://github.com/prasadus92/espeak-ng/tree/kn-long-stops), [kn-tap-r](https://github.com/prasadus92/espeak-ng/tree/kn-tap-r), [kn-zha-and-vowel-signs](https://github.com/prasadus92/espeak-ng/tree/kn-zha-and-vowel-signs), [kn-number-words](https://github.com/prasadus92/espeak-ng/tree/kn-number-words) and [kn-zwj-after-virama](https://github.com/prasadus92/espeak-ng/tree/kn-zwj-after-virama). Each `only-*.json` is 1 branch built on its own, and `after.json` is all 5 merged.
+
+The rules in `rules/` and the 5 changes were written while looking at these 683 items, so these are in-sample scores. WikiPron, below, is the check on words neither was written from.
+
 | Set | Items | Before: correct | After: correct | Before: PER | After: PER |
 |---|---|---|---|---|---|
 | All | 683 | 44.2% | 99.7% | 11.17% | 0.09% |
@@ -55,7 +59,7 @@ eSpeak NG `master` at ee9fa7cc (1.53.0), before and after 5 Kannada changes: lon
 
 ## WikiPron
 
-`tools/wikipron_check.py` on WikiPron's 1,713 Kannada words from Wiktionary (`kan_knda_broad.tsv`, not copied here):
+`tools/wikipron_check.py` on WikiPron's 1,713 Kannada words from Wiktionary: `data/scrape/tsv/kan_knda_broad.tsv` as of WikiPron commit [1b6fce9](https://github.com/CUNY-CL/wikipron/blob/1b6fce9d894e38eb65431676e4b2fcfc3db19db8/data/scrape/tsv/kan_knda_broad.tsv), SHA-256 `e6ab7c777166e9bc55b48f27fd525981f526205d9f268257baf09d77b656a486`, not copied here:
 
 | Engine | Exact match |
 |---|---|
@@ -64,7 +68,7 @@ eSpeak NG `master` at ee9fa7cc (1.53.0), before and after 5 Kannada changes: lon
 | tapped ರ only | 1,435 (83.8%) |
 | all 5 changes | 1,624 (94.8%) |
 
-The rules in `rules/orthography.toml` agree with 1,624 of the 1,713 WikiPron entries (94.8%). The rest use narrower vowel symbols (ɑ, ə, ŭ) or have entry slips, so 94.8% is the most any engine can score on that list here.
+The rules in `rules/orthography.toml` agree with 1,624 of the 1,713 WikiPron entries (94.8%). The rest use narrower vowel symbols (ɑ, ə, ŭ) or have entry slips, so 94.8% is the most an engine that follows these rules can score on that list.
 
 ## Still failing
 
