@@ -50,7 +50,6 @@ uv run --with pytest pytest
 
 - [kannadi](https://github.com/openkannada/kannadi): Kannada text normalization and akshara segmentation.
 - [kannada-readiness](https://github.com/openkannada/kannada-readiness): the scorecard, whose task 9 asks whether a screen reader can read Kannada.
-- [kannada-test-corpus](https://github.com/openkannada/kannada-test-corpus): every Kannada test set across Open Kannada, with source and license.
 
 ## License
 
